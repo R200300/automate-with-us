@@ -306,6 +306,40 @@ export type Database = {
           },
         ]
       }
+      feedback_submissions: {
+        Row: {
+          company_name: string | null
+          country: string | null
+          created_at: string
+          email: string
+          feedback: string
+          full_name: string
+          id: string
+          source: string
+        }
+        ComputedFields: never
+        Insert: {
+          company_name?: string | null
+          country?: string | null
+          created_at?: string
+          email: string
+          feedback: string
+          full_name: string
+          id?: string
+          source?: string
+        }
+        Update: {
+          company_name?: string | null
+          country?: string | null
+          created_at?: string
+          email?: string
+          feedback?: string
+          full_name?: string
+          id?: string
+          source?: string
+        }
+        Relationships: []
+      }
       invoices: {
         Row: {
           amount: number
