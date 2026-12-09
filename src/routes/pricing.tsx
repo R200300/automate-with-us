@@ -23,14 +23,16 @@ export const Route = createFileRoute("/pricing")({
         content:
           "Simple, fixed-price AI automation plans for SMBs. Starter from $1,200 setup + $499/mo, Growth from $3,500, and custom Scale plans. Free quote on your call.",
       },
-      { property: "og:title", content: "Pricing | InstaLoop" },
+      { property: "og:title", content: "Pricing | PYROTASK" },
       {
         property: "og:description",
         content: "Transparent AI automation pricing with fixed quotes and no hourly surprises.",
       },
-      { property: "og:url", content: "/pricing" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://automate-with-us.lovable.app/pricing" },
     ],
-    links: [{ rel: "canonical", href: "/pricing" }],
+    links: [{ rel: "canonical", href: "https://automate-with-us.lovable.app/pricing" }],
   }),
   component: PricingPage,
 });

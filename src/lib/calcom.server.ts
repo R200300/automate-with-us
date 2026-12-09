@@ -90,7 +90,7 @@ export async function createBooking(input: {
         ...(input.phone ? { phoneNumber: input.phone } : {}),
       },
       ...(input.notes ? { bookingFieldsResponses: { notes: input.notes } } : {}),
-      metadata: { source: "instaloop-website" },
+      metadata: { source: "pyrotask-website" },
     }),
   });
 

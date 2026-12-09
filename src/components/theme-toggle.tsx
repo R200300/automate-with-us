@@ -5,7 +5,7 @@ export function ThemeToggle() {
   const [dark, setDark] = useState(false);
 
   useEffect(() => {
-    const stored = window.localStorage.getItem("nexora-theme");
+    const stored = window.localStorage.getItem("pyrotask-theme");
     const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
     const isDark = stored ? stored === "dark" : prefersDark;
     setDark(isDark);
@@ -16,7 +16,7 @@ export function ThemeToggle() {
     const next = !dark;
     setDark(next);
     document.documentElement.classList.toggle("dark", next);
-    window.localStorage.setItem("nexora-theme", next ? "dark" : "light");
+    window.localStorage.setItem("pyrotask-theme", next ? "dark" : "light");
   };
 
   return (

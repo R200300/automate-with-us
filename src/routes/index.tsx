@@ -28,21 +28,23 @@ import {
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "AI Automation Agency for Small Business | InstaLoop" },
+      { title: "AI Automation Agency for Small Business | PYROTASK" },
       {
         name: "description",
         content:
-          "InstaLoop builds AI voice agents, chatbots, and workflow automation that save SMBs 18+ hours a week. Book a free discovery call today.",
+          "PYROTASK builds AI voice agents, chatbots, and workflow automation that save SMBs 18+ hours a week. Book a free discovery call today.",
       },
-      { property: "og:title", content: "AI Automation Agency for Small Business | InstaLoop" },
+      { property: "og:title", content: "AI Automation Agency for Small Business | PYROTASK" },
       {
         property: "og:description",
         content:
           "AI voice agents, chatbots, and automation that answer every call and capture every lead. Free discovery call.",
       },
-      { property: "og:url", content: "/" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://automate-with-us.lovable.app/" },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: "https://automate-with-us.lovable.app/" }],
   }),
   component: Home,
 });
@@ -129,11 +131,11 @@ function Home() {
         </div>
       </Section>
 
-      {/* 4. Why Choose InstaLoop */}
+      {/* 4. Why Choose PYROTASK */}
       <Section muted>
         <SectionHeading
-          eyebrow="Why InstaLoop"
-          title="Why growing businesses choose InstaLoop"
+          eyebrow="Why PYROTASK"
+          title="Why growing businesses choose PYROTASK"
           subtitle="We are not a software vendor. We are the team that studies your process, builds the system, and stays with you after launch."
         />
         <div className="mt-12">
@@ -211,19 +213,19 @@ function Home() {
               {[
                 { who: "Caller", text: "Hi, do you handle emergency leaks on weekends?" },
                 {
-                  who: "InstaLoop AI",
+                  who: "PYROTASK AI",
                   text: "Yes, we do. I can get a technician to you today. What's your postcode?",
                 },
                 { who: "Caller", text: "It's SW1A 2AA." },
                 {
-                  who: "InstaLoop AI",
+                  who: "PYROTASK AI",
                   text: "Great — I have a 4:30pm slot. Shall I lock it in and text you the confirmation?",
                 },
               ].map((m, i) => (
                 <div
                   key={i}
                   className={`max-w-[85%] rounded-2xl px-4 py-2.5 text-sm ${
-                    m.who === "InstaLoop AI"
+                    m.who === "PYROTASK AI"
                       ? "ml-auto bg-primary text-primary-foreground"
                       : "bg-secondary text-secondary-foreground"
                   }`}

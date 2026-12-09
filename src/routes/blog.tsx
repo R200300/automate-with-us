@@ -6,20 +6,22 @@ import { posts, trustBadges } from "@/data/site";
 export const Route = createFileRoute("/blog")({
   head: () => ({
     meta: [
-      { title: "AI Automation Blog for Small Businesses | InstaLoop" },
+      { title: "AI Automation Blog for Small Businesses | PYROTASK" },
       {
         name: "description",
         content:
           "Practical guides on AI voice agents, chatbots, WhatsApp automation, CRM cleanup, and calculating automation ROI for small and medium businesses.",
       },
-      { property: "og:title", content: "AI Automation Blog | InstaLoop" },
+      { property: "og:title", content: "AI Automation Blog | PYROTASK" },
       {
         property: "og:description",
         content: "Simple, practical AI automation guides written for busy business owners.",
       },
-      { property: "og:url", content: "/blog" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://automate-with-us.lovable.app/blog" },
     ],
-    links: [{ rel: "canonical", href: "/blog" }],
+    links: [{ rel: "canonical", href: "https://automate-with-us.lovable.app/blog" }],
   }),
   component: BlogPage,
 });

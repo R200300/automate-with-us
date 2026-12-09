@@ -17,21 +17,23 @@ import { processSteps, services, stats, testimonials, trustBadges } from "@/data
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "AI Automation Services | Voice Agents, Chatbots & Workflows" },
+      { title: "AI Automation Services | Voice Agents, Chatbots & Workflows | PYROTASK" },
       {
         name: "description",
         content:
-          "Explore InstaLoop services: AI voice agents, chatbots, support and lead automation, WhatsApp, CRM, email, and custom AI builds for SMBs.",
+          "Explore PYROTASK services: AI voice agents, chatbots, support and lead automation, WhatsApp, CRM, email, and custom AI builds for SMBs.",
       },
-      { property: "og:title", content: "AI Automation Services | InstaLoop" },
+      { property: "og:title", content: "AI Automation Services | PYROTASK" },
       {
         property: "og:description",
         content:
           "Ten AI automation services that answer calls, capture leads, and remove repetitive work from your team.",
       },
-      { property: "og:url", content: "/services" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://automate-with-us.lovable.app/services" },
     ],
-    links: [{ rel: "canonical", href: "/services" }],
+    links: [{ rel: "canonical", href: "https://automate-with-us.lovable.app/services" }],
   }),
   component: ServicesPage,
 });

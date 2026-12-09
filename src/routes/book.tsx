@@ -26,17 +26,18 @@ import { services, stats, testimonials, trustBadges } from "@/data/site";
 export const Route = createFileRoute("/book")({
   head: () => ({
     meta: [
-      { title: "Book a Free AI Automation Consultation | InstaLoop" },
+      { title: "Book a Free AI Automation Consultation | PYROTASK" },
       {
         name: "description",
         content: "Book a free 30-minute AI automation discovery call. Get an honest review of your process and a clear plan for what to automate first. No credit card needed.",
       },
-      { property: "og:title", content: "Book a Free Consultation | InstaLoop" },
+      { property: "og:title", content: "Book a Free Consultation | PYROTASK" },
       { property: "og:description", content: "Free 30-minute discovery call with an AI automation expert. Walk away with a clear plan." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://automate-with-us.lovable.app/book" },
     ],
-    links: [{ rel: "canonical", href: "/book" }],
+    links: [{ rel: "canonical", href: "https://automate-with-us.lovable.app/book" }],
   }),
   component: BookPage,
 });

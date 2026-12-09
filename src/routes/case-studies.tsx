@@ -14,20 +14,22 @@ import { caseStudies, stats, trustBadges } from "@/data/site";
 export const Route = createFileRoute("/case-studies")({
   head: () => ({
     meta: [
-      { title: "AI Automation Case Studies & Results | InstaLoop" },
+      { title: "AI Automation Case Studies & Results | PYROTASK" },
       {
         name: "description",
         content:
           "Real results from AI automation: +38 jobs booked, 72% tickets auto-resolved, 33% fewer no-shows. See how SMBs cut costs and win more leads.",
       },
-      { property: "og:title", content: "AI Automation Case Studies | InstaLoop" },
+      { property: "og:title", content: "AI Automation Case Studies | PYROTASK" },
       {
         property: "og:description",
         content: "Measurable outcomes from AI voice agents, chatbots, and workflow automation projects.",
       },
-      { property: "og:url", content: "/case-studies" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://automate-with-us.lovable.app/case-studies" },
     ],
-    links: [{ rel: "canonical", href: "/case-studies" }],
+    links: [{ rel: "canonical", href: "https://automate-with-us.lovable.app/case-studies" }],
   }),
   component: CaseStudiesPage,
 });

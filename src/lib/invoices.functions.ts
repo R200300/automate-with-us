@@ -121,7 +121,7 @@ export const createInvoice = createServerFn({ method: "POST" })
 
     const subtotal = data.lineItems.reduce((sum, i) => sum + i.quantity * i.unitPrice, 0);
     const amount = Math.round((subtotal + data.taxAmount) * 100) / 100;
-    const invoiceNumber = `NEX-${new Date().getFullYear()}-${Math.floor(Math.random() * 90000 + 10000)}`;
+    const invoiceNumber = `PYR-${new Date().getFullYear()}-${Math.floor(Math.random() * 90000 + 10000)}`;
 
     const { data: invoice, error } = await context.supabase
       .from("invoices")

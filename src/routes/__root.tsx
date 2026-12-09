@@ -13,6 +13,7 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { WhatsAppChatLink } from "@/components/whatsapp-chat-link";
 import { Toaster } from "@/components/ui/sonner";
 
 
@@ -84,14 +85,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "InstaLoop — AI Automation Agency for Growing Businesses" },
+      { title: "PYROTASK — AI Automation Agency for Growing Businesses" },
       {
         name: "description",
         content:
-          "InstaLoop builds AI voice agents, chatbots, and workflow automation for small and medium businesses in the USA, UK, Canada, and Australia.",
+          "PYROTASK builds AI voice agents, chatbots, and workflow automation for small and medium businesses in the USA, UK, Canada, and Australia.",
       },
       { name: "author", content: "Ravishankar Sharma" },
-      { property: "og:site_name", content: "InstaLoop" },
+      { property: "og:site_name", content: "PYROTASK" },
+      { property: "og:type", content: "website" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -111,7 +113,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Organization",
-          name: "InstaLoop",
+          name: "PYROTASK",
           founder: { "@type": "Person", name: "Ravishankar Sharma" },
           address: {
             "@type": "PostalAddress",
@@ -161,6 +163,7 @@ function RootComponent() {
           <Outlet />
         </main>
         <SiteFooter />
+        <WhatsAppChatLink />
       </div>
       <Toaster />
     </QueryClientProvider>

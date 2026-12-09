@@ -16,20 +16,22 @@ import { industries, processSteps, stats, testimonials, trustBadges } from "@/da
 export const Route = createFileRoute("/industries")({
   head: () => ({
     meta: [
-      { title: "Industries We Serve | AI Automation for SMBs | InstaLoop" },
+      { title: "Industries We Serve | AI Automation for SMBs | PYROTASK" },
       {
         name: "description",
         content:
           "AI automation playbooks for real estate, clinics, home services, e-commerce, professional services, fitness, education, and logistics teams.",
       },
-      { property: "og:title", content: "Industries We Serve | InstaLoop" },
+      { property: "og:title", content: "Industries We Serve | PYROTASK" },
       {
         property: "og:description",
         content: "Proven AI automation playbooks for eight industries across the USA, UK, Canada, and Australia.",
       },
-      { property: "og:url", content: "/industries" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://automate-with-us.lovable.app/industries" },
     ],
-    links: [{ rel: "canonical", href: "/industries" }],
+    links: [{ rel: "canonical", href: "https://automate-with-us.lovable.app/industries" }],
   }),
   component: IndustriesPage,
 });

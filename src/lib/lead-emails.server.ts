@@ -1,14 +1,14 @@
 import { sendLovableEmail } from "@lovable.dev/email-js";
 
 const BRAND = {
-  name: "InstaLoop",
+  name: "PYROTASK",
   tagline: "AI automation for growing businesses",
   primary: "#2563EB",
   dark: "#0F172A",
   accent: "#22C55E",
   address: "Sector 22, Gurgaon, Haryana, India 122015",
-  replyTo: "sales.leadforgeai@gmail.com",
-  ownerEmail: "sales.leadforgeai@gmail.com",
+  replyTo: "ravishankardewapur@gmail.com",
+  ownerEmail: "ravishankardewapur@gmail.com",
 };
 
 export interface LeadEmailData {

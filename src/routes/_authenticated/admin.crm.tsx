@@ -330,7 +330,7 @@ function CrmPage() {
               size="sm"
               className="rounded-full"
               disabled={selectedLeads.length === 0}
-              onClick={() => exportLeadsCsv(selectedLeads, "instaloop-selected-leads.csv")}
+              onClick={() => exportLeadsCsv(selectedLeads, "pyrotask-selected-leads.csv")}
             >
               <Download className="size-4" /> Export selected
             </Button>

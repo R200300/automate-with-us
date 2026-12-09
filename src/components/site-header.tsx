@@ -3,7 +3,7 @@ import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/theme-toggle";
-import instaLoopLogo from "@/assets/instaloop-logo.png";
+import pyrotaskLogo from "@/assets/pyrotask-logo.png.asset.json";
 
 const nav = [
   { to: "/", label: "Home" },
@@ -36,12 +36,10 @@ export function SiteHeader() {
       <div className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between px-5 lg:px-8">
         <Link to="/" className="flex items-center gap-2.5" onClick={() => setOpen(false)}>
           <img
-            src={instaLoopLogo}
-            alt=""
-            aria-hidden="true"
-            className="h-9 w-auto shrink-0 object-contain"
+            src={pyrotaskLogo.url}
+            alt="PYROTASK"
+            className="h-8 w-32 shrink-0 object-contain sm:w-36"
           />
-          <span className="font-display text-base font-bold tracking-tight">InstaLoop</span>
         </Link>
 
         <nav className="hidden items-center gap-1 lg:flex">
