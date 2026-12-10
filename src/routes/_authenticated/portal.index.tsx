@@ -21,6 +21,17 @@ import { Badge } from "@/components/ui/badge";
 import { Progress } from "@/components/ui/progress";
 
 export const Route = createFileRoute("/_authenticated/portal/")({
+  head: () => ({
+    meta: [
+      { title: "Client Portal | PYROTASK" },
+      { name: "description", content: "Track your PYROTASK projects, progress, and account details." },
+      { property: "og:title", content: "Client Portal | PYROTASK" },
+      { property: "og:description", content: "Your private PYROTASK project dashboard." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "robots", content: "noindex, nofollow" },
+    ],
+  }),
   component: PortalDashboard,
 });
 

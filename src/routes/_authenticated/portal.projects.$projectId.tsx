@@ -8,6 +8,17 @@ import { Progress } from "@/components/ui/progress";
 import { Button } from "@/components/ui/button";
 
 export const Route = createFileRoute("/_authenticated/portal/projects/$projectId")({
+  head: () => ({
+    meta: [
+      { title: "Project Details | PYROTASK Client Portal" },
+      { name: "description", content: "View progress, milestones, and project updates in your PYROTASK client portal." },
+      { property: "og:title", content: "Project Details | PYROTASK" },
+      { property: "og:description", content: "Private project progress and milestones for PYROTASK clients." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "robots", content: "noindex, nofollow" },
+    ],
+  }),
   component: ProjectDetail,
 });
 

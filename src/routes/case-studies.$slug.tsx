@@ -13,12 +13,20 @@ export const Route = createFileRoute("/case-studies/$slug")({
   head: ({ loaderData }) => {
     if (!loaderData) {
       return {
-        meta: [{ title: "Case Study Unavailable | InstaLoop" }, { name: "robots", content: "noindex" }],
+        meta: [
+          { title: "Case Study Unavailable | PYROTASK" },
+          { name: "description", content: "This PYROTASK client story is unavailable. Browse other AI automation results." },
+          { property: "og:title", content: "Case Study Unavailable | PYROTASK" },
+          { property: "og:description", content: "Browse client results from PYROTASK AI automation projects." },
+          { property: "og:type", content: "article" },
+          { name: "twitter:card", content: "summary_large_image" },
+          { name: "robots", content: "noindex" },
+        ],
       };
     }
     const { study } = loaderData;
-    const title = `${study.client} Case Study | InstaLoop`;
-    const description = `How InstaLoop helped ${study.client} (${study.industry}) — ${study.results
+    const title = `${study.client} Case Study | PYROTASK`;
+    const description = `How PYROTASK helped ${study.client} (${study.industry}) — ${study.results
       .map((r) => `${r.value} ${r.label}`)
       .join(", ")}.`;
     return {
@@ -29,8 +37,9 @@ export const Route = createFileRoute("/case-studies/$slug")({
         { property: "og:description", content: description },
         { property: "og:type", content: "article" },
         { name: "twitter:card", content: "summary_large_image" },
+        { property: "og:url", content: `https://automate-with-us.lovable.app/case-studies/${study.slug}` },
       ],
-      links: [{ rel: "canonical", href: `/case-studies/${study.slug}` }],
+      links: [{ rel: "canonical", href: `https://automate-with-us.lovable.app/case-studies/${study.slug}` }],
     };
   },
   notFoundComponent: CaseStudyNotFound,

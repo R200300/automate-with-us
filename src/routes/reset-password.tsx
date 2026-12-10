@@ -10,18 +10,20 @@ import { Label } from "@/components/ui/label";
 export const Route = createFileRoute("/reset-password")({
   head: () => ({
     meta: [
-      { title: "Set a New Password | InstaLoop" },
+      { title: "Set a New Password | PYROTASK" },
       {
         name: "description",
-        content: "Choose a new password for your InstaLoop client portal account.",
+        content: "Choose a new password for your PYROTASK client portal account.",
       },
-      { property: "og:title", content: "Set a New Password | InstaLoop" },
+      { property: "og:title", content: "Set a New Password | PYROTASK" },
       {
         property: "og:description",
-        content: "Securely update the password for your InstaLoop portal account.",
+        content: "Securely update the password for your PYROTASK portal account.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://automate-with-us.lovable.app/reset-password" },
+      { name: "robots", content: "noindex, nofollow" },
     ],
   }),
   component: ResetPasswordPage,

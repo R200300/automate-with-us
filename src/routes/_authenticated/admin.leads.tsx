@@ -25,13 +25,13 @@ import {
 export const Route = createFileRoute("/_authenticated/admin/leads")({
   head: () => ({
     meta: [
-      { title: "Leads Dashboard | InstaLoop" },
+      { title: "Leads Dashboard | PYROTASK" },
       {
         name: "description",
         content:
-          "Internal dashboard listing every consultation request submitted through the InstaLoop website.",
+          "Private dashboard listing consultation requests submitted through the PYROTASK website.",
       },
-      { property: "og:title", content: "Leads Dashboard | InstaLoop" },
+      { property: "og:title", content: "Leads Dashboard | PYROTASK" },
       { property: "og:description", content: "Review incoming AI automation consultation requests." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -119,6 +119,9 @@ function AdminLeadsPage() {
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
+          <Button asChild variant="outline" className="rounded-full">
+            <Link to="/admin/feedback">Feedback inbox</Link>
+          </Button>
           <Button asChild className="rounded-full">
             <Link to="/admin/crm">Open CRM pipeline</Link>
           </Button>

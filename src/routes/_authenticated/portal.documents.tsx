@@ -24,6 +24,17 @@ import {
 } from "@/components/ui/select";
 
 export const Route = createFileRoute("/_authenticated/portal/documents")({
+  head: () => ({
+    meta: [
+      { title: "Document Center | PYROTASK Client Portal" },
+      { name: "description", content: "View and manage private files shared with your PYROTASK client account." },
+      { property: "og:title", content: "Document Center | PYROTASK" },
+      { property: "og:description", content: "Private project documents in the PYROTASK client portal." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "robots", content: "noindex, nofollow" },
+    ],
+  }),
   component: DocumentCenter,
 });
 
@@ -111,7 +122,7 @@ function DocumentCenter() {
       <div className="surface-card mt-8 p-6">
         <h2 className="font-display text-lg font-semibold">Upload a document</h2>
         <p className="mt-1 text-sm text-muted-foreground">
-          PDF, images, spreadsheets and docs up to 20MB. Only you and the InstaLoop team can open them.
+          PDF, images, spreadsheets and docs up to 20MB. Only you and the PYROTASK team can open them.
         </p>
         <div className="mt-5 grid gap-3 sm:grid-cols-3">
           <Select value={category} onValueChange={(v) => setCategory(v as typeof category)}>

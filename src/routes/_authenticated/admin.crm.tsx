@@ -49,13 +49,13 @@ import {
 export const Route = createFileRoute("/_authenticated/admin/crm")({
   head: () => ({
     meta: [
-      { title: "CRM Pipeline | InstaLoop" },
+      { title: "CRM Pipeline | PYROTASK" },
       {
         name: "description",
         content:
-          "Internal CRM pipeline for InstaLoop: track every consultation lead from first contact to won or lost.",
+          "Private PYROTASK CRM pipeline for tracking consultation leads from first contact to won or lost.",
       },
-      { property: "og:title", content: "CRM Pipeline | InstaLoop" },
+      { property: "og:title", content: "CRM Pipeline | PYROTASK" },
       { property: "og:description", content: "Track AI automation leads through the full sales pipeline." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
