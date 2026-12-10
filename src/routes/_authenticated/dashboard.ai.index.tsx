@@ -10,7 +10,13 @@ import { Progress } from "@/components/ui/progress";
 export const Route = createFileRoute("/_authenticated/dashboard/ai/")({
   head: () => ({
     meta: [
-      { title: "AI Automation Hub — InstaLoop" },
+      { title: "AI Automation Hub | PYROTASK" },
+      { name: "description", content: "Private overview of your PYROTASK AI assistants, chatbots, workflows, and usage." },
+      { property: "og:title", content: "AI Automation Hub | PYROTASK" },
+      { property: "og:description", content: "Review AI tools, monthly usage, and activity in the PYROTASK automation hub." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://automate-with-us.lovable.app/dashboard/ai" },
       { name: "robots", content: "noindex" },
     ],
   }),

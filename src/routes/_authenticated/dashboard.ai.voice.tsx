@@ -36,7 +36,13 @@ import {
 export const Route = createFileRoute("/_authenticated/dashboard/ai/voice")({
   head: () => ({
     meta: [
-      { title: "Voice Agents — InstaLoop" },
+      { title: "Voice Agents | PYROTASK" },
+      { name: "description", content: "Configure private AI voice agent greetings, objectives, languages, and call settings in PYROTASK." },
+      { property: "og:title", content: "Voice Agents | PYROTASK" },
+      { property: "og:description", content: "Manage AI voice agent settings and provider readiness in PYROTASK." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://automate-with-us.lovable.app/dashboard/ai/voice" },
       { name: "robots", content: "noindex" },
     ],
   }),

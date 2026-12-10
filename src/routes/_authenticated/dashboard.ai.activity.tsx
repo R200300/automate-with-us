@@ -18,7 +18,13 @@ import {
 export const Route = createFileRoute("/_authenticated/dashboard/ai/activity")({
   head: () => ({
     meta: [
-      { title: "AI Activity — InstaLoop" },
+      { title: "AI Activity Log | PYROTASK" },
+      { name: "description", content: "Review the private activity history of AI tools and automation workflows in PYROTASK." },
+      { property: "og:title", content: "AI Activity Log | PYROTASK" },
+      { property: "og:description", content: "Filter AI events and workflow activity in the PYROTASK account." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://automate-with-us.lovable.app/dashboard/ai/activity" },
       { name: "robots", content: "noindex" },
     ],
   }),

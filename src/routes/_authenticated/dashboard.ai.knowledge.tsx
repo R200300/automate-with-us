@@ -30,7 +30,13 @@ import {
 export const Route = createFileRoute("/_authenticated/dashboard/ai/knowledge")({
   head: () => ({
     meta: [
-      { title: "Knowledge Base — InstaLoop" },
+      { title: "Knowledge Base | PYROTASK" },
+      { name: "description", content: "Manage private source documents used by your PYROTASK AI assistants and chatbots." },
+      { property: "og:title", content: "Knowledge Base | PYROTASK" },
+      { property: "og:description", content: "Review knowledge collections and source documents in PYROTASK." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://automate-with-us.lovable.app/dashboard/ai/knowledge" },
       { name: "robots", content: "noindex" },
     ],
   }),

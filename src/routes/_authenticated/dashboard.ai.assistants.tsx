@@ -38,7 +38,13 @@ import {
 export const Route = createFileRoute("/_authenticated/dashboard/ai/assistants")({
   head: () => ({
     meta: [
-      { title: "AI Assistants — InstaLoop" },
+      { title: "AI Assistants | PYROTASK" },
+      { name: "description", content: "Create and manage private AI assistant instructions and settings in PYROTASK." },
+      { property: "og:title", content: "AI Assistants | PYROTASK" },
+      { property: "og:description", content: "Configure the secure reasoning, tone, and guardrails for your PYROTASK assistants." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://automate-with-us.lovable.app/dashboard/ai/assistants" },
       { name: "robots", content: "noindex" },
     ],
   }),

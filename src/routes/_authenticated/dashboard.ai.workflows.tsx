@@ -42,7 +42,13 @@ import {
 export const Route = createFileRoute("/_authenticated/dashboard/ai/workflows")({
   head: () => ({
     meta: [
-      { title: "Workflows — InstaLoop" },
+      { title: "AI Workflows | PYROTASK" },
+      { name: "description", content: "Build and test private AI automation workflows in your PYROTASK account." },
+      { property: "og:title", content: "AI Workflows | PYROTASK" },
+      { property: "og:description", content: "Manage workflow steps, test runs, and execution history in PYROTASK." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://automate-with-us.lovable.app/dashboard/ai/workflows" },
       { name: "robots", content: "noindex" },
     ],
   }),

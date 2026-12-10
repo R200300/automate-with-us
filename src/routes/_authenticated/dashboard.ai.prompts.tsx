@@ -38,7 +38,13 @@ import {
 export const Route = createFileRoute("/_authenticated/dashboard/ai/prompts")({
   head: () => ({
     meta: [
-      { title: "Prompt Library — InstaLoop" },
+      { title: "Prompt Library | PYROTASK" },
+      { name: "description", content: "Manage and test reusable AI prompts in your private PYROTASK account." },
+      { property: "og:title", content: "Prompt Library | PYROTASK" },
+      { property: "og:description", content: "Organize reusable prompts and test them through PYROTASK's AI tools." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://automate-with-us.lovable.app/dashboard/ai/prompts" },
       { name: "robots", content: "noindex" },
     ],
   }),

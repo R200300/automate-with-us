@@ -8,7 +8,13 @@ import { AiShell, StatCard, formatNumber } from "@/components/ai/ai-shell";
 export const Route = createFileRoute("/_authenticated/dashboard/ai/usage")({
   head: () => ({
     meta: [
-      { title: "AI Usage — InstaLoop" },
+      { title: "AI Usage & Billing | PYROTASK" },
+      { name: "description", content: "View private AI request, document, workflow, and token usage for your PYROTASK account." },
+      { property: "og:title", content: "AI Usage & Billing | PYROTASK" },
+      { property: "og:description", content: "Track usage totals and monthly allowance in the PYROTASK AI hub." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://automate-with-us.lovable.app/dashboard/ai/usage" },
       { name: "robots", content: "noindex" },
     ],
   }),

@@ -38,7 +38,13 @@ import {
 export const Route = createFileRoute("/_authenticated/dashboard/ai/chatbots")({
   head: () => ({
     meta: [
-      { title: "AI Chatbots — InstaLoop" },
+      { title: "AI Chatbots | PYROTASK" },
+      { name: "description", content: "Build and test private AI chatbots for your business from your PYROTASK account." },
+      { property: "og:title", content: "AI Chatbots | PYROTASK" },
+      { property: "og:description", content: "Manage chatbot prompts, assistants, and knowledge sources in PYROTASK." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://automate-with-us.lovable.app/dashboard/ai/chatbots" },
       { name: "robots", content: "noindex" },
     ],
   }),
